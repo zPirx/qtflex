@@ -6,8 +6,6 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.8"
 
-[project.urls]
-Repository = "https://github.com/zPirx/qtflex"
 dependencies = []
 
 [build-system]
@@ -19,3 +17,6 @@ packages = ["qtflex"]
 
 [tool.setuptools.package-dir]
 qtflex = "."
+
+[project.urls]
+Repository = "https://github.com/zPirx/qtflex"
