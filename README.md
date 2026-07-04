@@ -97,10 +97,6 @@ Internal binding shim (PySide6 > PySide2 > PyQt6 > PyQt5, first importable
 wins); `Signal` normalized across PySide/PyQt. `qtflex.QT_BINDING` names the
 active binding.
 
-## License
-
-MIT
-
 ## FloorCap - stop child widgets from hard-flooring your window
 
 Qt sums every child's `minimumSizeHint` into the window's hard minimum; a
@@ -115,3 +111,7 @@ class MyPanel(FloorCap, QWidget):   # mixin form
 
 Capped = floor_cap(SomePanel, w=200)  # wrapper form
 ```
+
+## License
+
+MIT
