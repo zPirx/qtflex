@@ -3,7 +3,8 @@
 Qt widgets don't adapt their labels to available width. qtflex adds a small,
 cooperating set: a container that measures and broadcasts a width CLASS, and
 consumers (action bars, tree headers) that adapt to it - CSS-media-query
-thinking, but content-driven instead of pixel breakpoints.
+thinking, but content-driven instead of pixel breakpoints. Plus FloorCap: a
+one-line fix for child widgets that hard-floor your window's minimum size.
 
 Bindings: PySide6 (tested live), PyQt6 (import-smoked), PySide2/PyQt5
 (supported by the shim, untested). Zero dependencies beyond your Qt binding.
