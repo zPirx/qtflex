@@ -113,6 +113,16 @@ class MyPanel(FloorCap, QWidget):   # mixin form
 Capped = floor_cap(SomePanel, w=200)  # wrapper form
 ```
 
+## How this code was made
+
+This code is AI-drafted but human-directed and human-verified from the concept
+phase through every step, including testing and checking the code comments.
+
+No agent tools like Claude Code or Codex are involved. Every step is executed
+manually by me and every result is checked and tested.
+
+Full policy: https://github.com/zPirx/.github/blob/main/AI_POLICY.md
+
 ## License
 
 MIT
